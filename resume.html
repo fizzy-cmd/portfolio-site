@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Resume | Younes Maroufi</title>
+<meta name="description" content="Resume of Younes Maroufi, mechanical engineer: SolidWorks design, ESKD/GOST documentation, industrial equipment maintenance.">
+<meta property="og:title" content="Resume | Younes Maroufi">
+<meta property="og:description" content="Resume of Younes Maroufi, mechanical engineer: SolidWorks design, ESKD/GOST documentation, industrial equipment maintenance.">
+<meta property="og:image" content="/assets/img/portrait.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/">Younes Maroufi</a>
+  <nav><ul>
+    <li><a class="link" href="/">Home</a></li>
+    <li><a class="link" href="/resume">Resume</a></li>
+    <li><a class="link" href="/projects">Projects</a></li>
+  </ul></nav>
+</div></header>
+
+<main class="wrap prose">
+  <h1 style="margin-top:48px">Resume.</h1>
+  <p class="lead">I’m looking for a Mechanical Design Engineer or Mechanical Engineer position. My work covers 3D modelling, assemblies, technical drawings and manufacturing documentation in SolidWorks, with a focus on functionality, manufacturability and assembly.</p>
+  <div class="btns">
+    <a class="btn primary" href="/assets/Younes_Maroufi_CV_English.pdf">Download PDF (English)</a>
+    <a class="btn" href="/assets/Younes_Maroufi_CV_Russian.pdf">Download PDF (Russian)</a>
+  </div>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="en">English</button>
+    <button role="tab" aria-selected="false" data-tab="ru">Русский</button>
+  </div>
+  <div class="cv-pages" id="cv-en"><img src="/assets/img/cv-en-1.jpg" alt="Resume page 1 (EN)" loading="lazy"><img src="/assets/img/cv-en-2.jpg" alt="Resume page 2 (EN)" loading="lazy"></div>
+  <div class="cv-pages" id="cv-ru" hidden><img src="/assets/img/cv-ru-1.jpg" alt="Resume page 1 (RU)" loading="lazy"><img src="/assets/img/cv-ru-2.jpg" alt="Resume page 2 (RU)" loading="lazy"></div>
+</main>
+<footer><div class="wrap">© 2026 Younes Maroufi · <a href="mailto:youneswork00@gmail.com">youneswork00@gmail.com</a> · <a href="https://github.com/youneswork00-ux">GitHub</a></div></footer>
+<script src="/assets/site.js"></script>
+<script>
+document.querySelectorAll('.tabs button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.tabs button').forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+    document.getElementById('cv-en').hidden = b.dataset.tab !== 'en';
+    document.getElementById('cv-ru').hidden = b.dataset.tab !== 'ru';
+  });
+});
+</script>
+</body>
+</html>
